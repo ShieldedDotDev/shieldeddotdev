@@ -24,6 +24,6 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "preact": "^11.1.0"
+    "preact": "^11.2.0"
   }
 }
