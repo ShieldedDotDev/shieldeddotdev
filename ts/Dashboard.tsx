@@ -3,10 +3,10 @@ import type { TargetedEvent } from "preact";
 import { useEffect, useRef, useState } from "preact/hooks";
 
 import { AuthedApi } from "./api/authed";
-import { EnvApi, EnvInterface } from "./api/env";
+import { EnvApi, type EnvInterface } from "./api/env";
 import { isRequestError } from "./api/request";
-import { ShieldInterface, ShieldsApi } from "./api/shields";
-import { CreatedUserAPITokenInterface, UserAPITokenInterface, UserAPITokensApi } from "./api/tokens";
+import { type ShieldInterface, ShieldsApi } from "./api/shields";
+import { type CreatedUserAPITokenInterface, type UserAPITokenInterface, UserAPITokensApi } from "./api/tokens";
 import { ApiExamples } from "./components/ApiExamples";
 import { CopyableInput } from "./components/CopyableInput";
 import { Input } from "./components/Input";

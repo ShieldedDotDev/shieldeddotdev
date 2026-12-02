@@ -1,7 +1,7 @@
 import { render } from "preact";
 import { useEffect, useState } from "preact/hooks";
 
-import { EnvInterface } from "../api/env";
+import type { EnvInterface } from "../api/env";
 import { CopyableInput } from "./CopyableInput";
 import { Input } from "./Input";
 
