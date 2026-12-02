@@ -1,7 +1,7 @@
 import { render } from "preact";
 import { useState } from "preact/hooks";
 
-import { EnvInterface } from "../api/env";
+import type { EnvInterface } from "../api/env";
 
 interface ApiExampleGenerator {
 	(env: EnvInterface, title: string, text: string, color: string, token: string): string;
